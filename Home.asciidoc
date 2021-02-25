@@ -1,7 +1,12 @@
 Welcome to the vba-excel wiki!
 
-`//when I enter a percentage in cell. H8 it give the value in cell. L8, but also I want it to be able to do the opposite. When I enter a value in cell. L8 it give the percentage in cell. H8. Meaning that the user will have a choice to enter either the percentage (H8) or the value (L8).
-pre
+When I enter a percentage in cell H8 it give the value in cell L8, but also I want it to be able to do the opposite. 
+When I enter a value in cell L8 it give the percentage in cell H8. 
+Meaning that the user will have a choice to enter either the percentage (H8) or the value (L8).
+
+The solution I have applied is this:
+[source,vba]
+----
 Private Sub Worksheet_Change(ByVal Target As Range)
     If Not Intersect(Target, Range("H8")) Is Nothing Then
       If Range("H8").HasFormula Then Exit Sub
@@ -12,4 +17,5 @@ Private Sub Worksheet_Change(ByVal Target As Range)
       Range("H8").Value = "=L8/L7*100"
     End If
 End Sub
-/pre`
+----
+
