@@ -4,6 +4,8 @@ When I enter a percentage in cell H8 it give the value in cell L8, but also I wa
 When I enter a value in cell L8 it give the percentage in cell H8. 
 Meaning that the user will have a choice to enter either the percentage (H8) or the value (L8).
 
+image::https://scontent.fvlc1-1.fna.fbcdn.net/v/t1.0-9/153172689_10158984593514841_210354017038122432_n.jpg?_nc_cat=100&ccb=3&_nc_sid=825194&_nc_ohc=Sw67oInN5m8AX9wbRcU&_nc_ht=scontent.fvlc1-1.fna&oh=8042140c3aa1df5d01386fe672166e7d&oe=605C70CF[H8 % , L8 $]
+
 The solution I have applied is this:
 [source,vba]
 ----
